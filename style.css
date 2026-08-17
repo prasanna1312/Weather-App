@@ -1,0 +1,62 @@
+.weather
+{
+  border: 1px solid #4facfe;
+  padding:10px;
+  width:400px;
+  height:600px;
+ background: linear-gradient(
+    135deg,
+    #bde0fe,
+    #a2d2ff
+);
+border-radius: 20px;
+margin-top:30px;
+}
+
+body{
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    
+}
+   #error,
+    #cityName,
+    #temp,
+    #humidity,
+    #cloud,#pressure,#cloud{
+    margin-top: 12px;
+
+    padding: 12px;
+
+
+    border-radius: 10px;
+
+
+
+    font-size: 17px;
+}
+
+#cityInput {
+    padding: 10px;
+    width: 250px;
+
+    border: 1px solid #aaa;
+    border-radius: 8px;
+
+    font-size: 16px;
+    
+}
+
+#searchbtn {
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #4facfe;
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
